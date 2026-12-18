@@ -6,7 +6,7 @@ All ten code repositories passed locked environment sync, Ruff lint/format check
 
 | Repository | Local tests | GitHub Actions |
 | --- | --- | --- |
-| [audio-analysis](https://github.com/resonance-commons/audio-analysis) | 22 baseline; 1 neural deselected | [success](https://github.com/resonance-commons/audio-analysis/actions/runs/50280243623) |
+| [audio-analysis](https://github.com/resonance-commons/audio-analysis) | 22 baseline; 1 neural deselected | [Linux passed; macOS queued](https://github.com/resonance-commons/audio-analysis/actions/runs/50280239248) |
 | [library-pipeline](https://github.com/resonance-commons/library-pipeline) | 12 | [success](https://github.com/resonance-commons/library-pipeline/actions/runs/50280073284) |
 | [music-catalog](https://github.com/resonance-commons/music-catalog) | 16 | [success](https://github.com/resonance-commons/music-catalog/actions/runs/50280093210) |
 | [music-explorer](https://github.com/resonance-commons/music-explorer) | 9 | [success](https://github.com/resonance-commons/music-explorer/actions/runs/50280303114) |
@@ -21,8 +21,10 @@ All ten code repositories passed locked environment sync, Ruff lint/format check
 
 The music-explorer end-to-end recipe was executed with all installed component CLIs and Python 3.12.14. Twelve deterministic 18-second synthetic signals went through real FFmpeg/Essentia/librosa analysis in signal-only mode, the open 12-dimensional DSP embedding, canonical catalog IDs, pipeline ingestion, vector indexing, a time-bounded taste profile, candidate union across taste centers, ranking/diversity and temporal evaluation. A real leased pipeline job and repeated-enqueue idempotency were checked. The final result contained five recommendations and two scripted held-out likes.
 
-The numerical components were also exercised together with NumPy 1.26.4, while their standalone locks use NumPy 2.5.5. The complete publication snapshot is recorded in [ecosystem.lock.json](../ecosystem.lock.json).
+Search, profile, ranking and evaluation were also exercised together with NumPy 1.26.4; their standalone locks use NumPy 2.5.5. The complete publication snapshot is recorded in [ecosystem.lock.json](../ecosystem.lock.json).
 
 These checks establish execution, compatibility and specified invariants. Synthetic preferences do not validate human relevance, fairness or calibrated confidence. The DSP representation is a hand-designed, untrained baseline. Provider connectors currently import explicit offline exports; live OAuth/metadata acquisition and full provider audio access are not included. The explorer persists feedback but displays explicit recommendation snapshots; retraining/recomputation is separate. Optional MTG neural weights in audio-analysis retain non-commercial restrictions and are not part of the open DSP path.
 
 No private account exports, personal recommendation artifacts, credentials or third-party recordings are published in these repositories.
+
+At this verification point, all nine new component CI workflows passed. The original audio-analysis CI passed Linux, while its macOS hosted-runner job remained queued; the local macOS baseline suite passed. Dependency-bot update runs are not used as evidence of the CI workflow.
