@@ -6,7 +6,7 @@ Open-source building blocks for local music discovery and recommendation. Indepe
 | --- | --- |
 | [audio-analysis](https://github.com/resonance-commons/audio-analysis) | Local audio measurements, optional neural estimates and provenance |
 | [music-catalog](https://github.com/resonance-commons/music-catalog) | Recording identity and evidence-aware provider matching |
-| [source-connectors](https://github.com/resonance-commons/source-connectors) | Explicit collection exports and read-only metadata integrations |
+| [source-connectors](https://github.com/resonance-commons/source-connectors) | Offline Spotify, Qobuz and MusicBrainz export imports |
 | [library-pipeline](https://github.com/resonance-commons/library-pipeline) | Private, resumable analysis ingestion and artifact storage |
 | [music-models](https://github.com/resonance-commons/music-models) | Open DSP embedding baseline and artifact/license governance |
 | [music-search](https://github.com/resonance-commons/music-search) | Compatible vector indexing and candidate retrieval |

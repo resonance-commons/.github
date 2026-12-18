@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "purpose": "Reviewed initial interoperability snapshot, not a lockstep release requirement",
+  "python": "3.12",
+  "components": {
+    "audio-analysis": {
+      "repository": "https://github.com/resonance-commons/audio-analysis",
+      "commit": "abb14cb596d95bee402206b63e235eb33143a541",
+      "package_version": "0.1.0"
+    },
+    "library-pipeline": {
+      "repository": "https://github.com/resonance-commons/library-pipeline",
+      "commit": "2cab7e35946983167e5985a5adee10234f08da3b",
+      "package_version": "0.1.0"
+    },
+    "music-catalog": {
+      "repository": "https://github.com/resonance-commons/music-catalog",
+      "commit": "4fd37225a19b2dbb8ae363483dc6b1483c8bb2d8",
+      "package_version": "0.1.0"
+    },
+    "music-explorer": {
+      "repository": "https://github.com/resonance-commons/music-explorer",
+      "commit": "7f1db3a11faaadd9ea9dd791f39c1fa609097239",
+      "package_version": "0.1.0"
+    },
+    "music-models": {
+      "repository": "https://github.com/resonance-commons/music-models",
+      "commit": "00f67c9e77c0ee57bb80a89c565d91ff5f7cf5eb",
+      "package_version": "0.1.0"
+    },
+    "music-search": {
+      "repository": "https://github.com/resonance-commons/music-search",
+      "commit": "52a1c87c9f98e934877bdac051429877ec451179",
+      "package_version": "0.1.0"
+    },
+    "recommendation-engine": {
+      "repository": "https://github.com/resonance-commons/recommendation-engine",
+      "commit": "cf0a58dec9c0729226bc893cb1464eadad549e2d",
+      "package_version": "0.1.0"
+    },
+    "recommendation-evaluation": {
+      "repository": "https://github.com/resonance-commons/recommendation-evaluation",
+      "commit": "4692c6f8f2275d7c3bd61330d5df210af78b028f",
+      "package_version": "0.1.0"
+    },
+    "source-connectors": {
+      "repository": "https://github.com/resonance-commons/source-connectors",
+      "commit": "d28655f430ac90fc555c1e3e7f4172a27192241b",
+      "package_version": "0.1.0"
+    },
+    "taste-profile": {
+      "repository": "https://github.com/resonance-commons/taste-profile",
+      "commit": "01e3d2c641cba32b8876ce59b6577d413d198444",
+      "package_version": "0.1.0"
+    }
+  }
+}
